@@ -1,7 +1,8 @@
 # EcoLight IoT — Gün Işığı, Hareket ve Sıcaklığa Duyarlı Akıllı Aydınlatma ve Konfor İzleme Sistemi
 
 **Balıkesir Üniversitesi — Bilgisayar Mühendisliği Bölümü**  
-**Gömülü Sistemler Final Projesi (2026–2027 Güz)**
+**Gömülü Sistemler Final Projesi (2026–2027 Güz)**  
+**Öğrenci:** Muhammet Onur Özdemir (`202213709063`)
 
 ## Proje Özeti
 Bu proje, ESP32-WROOM-32 mikrodenetleyicisi kullanarak çalışma ortamlarında gün ışığı hasadı, hareket tabanlı otomatik aydınlatma kısma (PWM) ve sıcaklığa bağlı havalandırma kontrolü gerçekleştiren bir Nesnelerin İnterneti (IoT) gömülü sistemidir.
@@ -27,3 +28,9 @@ Projeyi kurulum yapmadan doğrudan tarayıcıda çalıştırmak için:
 - `libraries.txt`: Gerekli Arduino kütüphaneleri (`PubSubClient`, `DHT sensor library`, `Adafruit Unified Sensor`)
 - `panel.html`: Kurulum gerektirmeyen canlı MQTT Web izleme ve uzaktan kontrol paneli
 - `docs/`: Sistem blok diyagramı ve devre şeması görselleri
+
+## Sistem Blok Diyagramı ve Devre Şeması
+
+![Sistem Blok Diyagramı](docs/sistem_blok_diyagrami.png)
+
+![Devre Şeması](docs/devre_semasi.png)
